@@ -1,0 +1,66 @@
+import {
+    LayoutDashboard,
+    GraduationCap,
+    Users,
+    Building2,
+    School,
+    BookOpen,
+    CalendarDays,
+    ClipboardList,
+    FileText,
+    ChartNoAxesColumn,
+    CalendarCheck,
+    NotebookPen,
+    FolderOpen,
+    Bell,
+    UserCircle,
+    CalendarOff,
+    ShieldCheck,
+} from "lucide-react";
+
+export type Role = "ADMIN" | "TEACHER" | "STUDENT";
+
+export const navigation = {
+    ADMIN: [
+        { name: "Dashboard", href: "/admin", icon: LayoutDashboard },
+        { name: "Students", href: "/admin/students", icon: GraduationCap },
+        { name: "Teachers", href: "/admin/teachers", icon: Users },
+        { name: "Departments", href: "/admin/departments", icon: Building2 },
+        { name: "Classes", href: "/admin/classes", icon: School },
+        { name: "Subjects", href: "/admin/subjects", icon: BookOpen },
+        { name: "Teaching Assignments", href: "/admin/teaching-assignments", icon: ClipboardList },
+        { name: "Timetable", href: "/admin/timetable", icon: CalendarDays },
+        { name: "Examinations", href: "/admin/exams", icon: ClipboardList },
+        { name: "Results", href: "/admin/results", icon: FileText },
+        { name: "Leave Requests", href: "/admin/leaves", icon: CalendarOff },
+        { name: "User Management", href: "/admin/users", icon: ShieldCheck },
+        { name: "Reports", href: "/admin/reports", icon: ChartNoAxesColumn },
+    ],
+
+    TEACHER: [
+        { name: "Dashboard", href: "/teacher", icon: LayoutDashboard },
+        { name: "My Classes", href: "/teacher/classes", icon: School },
+        { name: "Attendance", href: "/teacher/attendance", icon: CalendarCheck },
+        { name: "Assignments", href: "/teacher/assignments", icon: NotebookPen },
+        { name: "Study Materials", href: "/teacher/materials", icon: FolderOpen },
+        { name: "Marks", href: "/teacher/marks", icon: FileText },
+        { name: "Timetable", href: "/teacher/timetable", icon: CalendarDays },
+        { name: "Examinations", href: "/teacher/exams", icon: ClipboardList },
+        { name: "Leave Requests", href: "/teacher/leaves", icon: CalendarOff },
+        { name: "Announcements", href: "/teacher/announcements", icon: Bell },
+    ],
+
+    STUDENT: [
+        { name: "Dashboard", href: "/student", icon: LayoutDashboard },
+        { name: "My Profile", href: "/student/profile", icon: UserCircle },
+        { name: "Attendance", href: "/student/attendance", icon: CalendarCheck },
+        { name: "Subjects", href: "/student/subjects", icon: BookOpen },
+        { name: "Assignments", href: "/student/assignments", icon: NotebookPen },
+        { name: "Study Materials", href: "/student/materials", icon: FolderOpen },
+        { name: "Timetable", href: "/student/timetable", icon: CalendarDays },
+        { name: "Examinations", href: "/student/exams", icon: ClipboardList },
+        { name: "Results", href: "/student/results", icon: FileText },
+        { name: "Leave Requests", href: "/student/leaves", icon: CalendarOff },
+        { name: "Notifications", href: "/student/notifications", icon: Bell },
+    ],
+};

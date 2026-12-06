@@ -1,18 +1,22 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  experimental: {
-    agentFeedback: true,
-  },
   cacheComponents: true,
-  partialPrefetching: true,
+
+  partialPrefetching: false,
+
   turbopack: {
     rules: {
       "*.css": {
         loaders: ["@tailwindcss/turbopack"],
         as: "*.css",
       },
+    },
+  },
+
+  experimental: {
+    serverActions: {
+      bodySizeLimit: "5mb",
     },
   },
 };
